@@ -8,7 +8,7 @@ app = FastAPI(title="Pakistan Cricket API")
 BASE_DIR = Path(__file__).resolve().parent
 
 # Updated CSV filename
-CSV_FILE = BASE_DIR / "pakistan_men_match_results_with_home_away.csv"
+CSV_FILE = BASE_DIR / "pakistan_all_matches.csv"
 
 
 @app.get("/")
